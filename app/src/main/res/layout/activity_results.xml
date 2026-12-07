@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/resultsRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ink"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="26dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:fontFamily="serif"
+            android:letterSpacing="0.15"
+            android:text="✦ THE ASHBOURNE POST ✦"
+            android:textColor="@color/muted_gold"
+            android:textSize="12sp" />
+
+        <ImageView
+            android:id="@+id/resultsEnvelope"
+            android:layout_width="120dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="22dp"
+            android:src="@drawable/sealed_envelope"
+            android:contentDescription="Sealed envelope" />
+
+        <TextView
+            android:id="@+id/endingTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:fontFamily="serif"
+            android:textColor="@color/cream"
+            android:textSize="34sp" />
+
+        <TextView
+            android:id="@+id/playerResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:fontFamily="serif"
+            android:textStyle="italic"
+            android:textColor="@color/muted_gold"
+            android:textSize="17sp" />
+
+        <LinearLayout
+            android:id="@+id/resultsCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:background="@drawable/parchment_background"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:fontFamily="serif"
+                android:letterSpacing="0.15"
+                android:text="YOUR FINAL SCORE"
+                android:textColor="@color/dark_brown"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/finalScore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:fontFamily="serif"
+                android:textColor="@color/dark_brown"
+                android:textSize="50sp" />
+
+            <TextView
+                android:id="@+id/newRecordText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:fontFamily="serif"
+                android:text="✦ A New Personal Record ✦"
+                android:textColor="@color/forest_green"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/antique_gold" />
+
+            <TextView
+                android:id="@+id/deliveredText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif"
+                android:textColor="@color/dark_brown"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/remainingLivesText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="serif"
+                android:textColor="@color/dark_brown"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/secretResultText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="serif"
+                android:textColor="@color/dark_brown"
+                android:textSize="17sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/antique_gold" />
+
+            <TextView
+                android:id="@+id/endingStory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif"
+                android:textStyle="italic"
+                android:gravity="center"
+                android:lineSpacingExtra="5dp"
+                android:textColor="@color/dark_brown"
+                android:textSize="17sp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/playAgainButton"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/wax_button"
+            android:backgroundTint="@null"
+            android:fontFamily="serif"
+            android:text="Begin Another Journey"
+            android:textAllCaps="false"
+            android:textColor="@color/cream"
+            android:textSize="17sp" />
+
+        <Button
+            android:id="@+id/shareButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/antique_button"
+            android:backgroundTint="@null"
+            android:fontFamily="serif"
+            android:text="Share Your Story"
+            android:textAllCaps="false"
+            android:textColor="@color/cream" />
+
+        <Button
+            android:id="@+id/returnHomeButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/antique_button"
+            android:backgroundTint="@null"
+            android:fontFamily="serif"
+            android:text="Return to the Post Office"
+            android:textAllCaps="false"
+            android:textColor="@color/muted_gold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="18dp"
+            android:gravity="center"
+            android:fontFamily="serif"
+            android:textStyle="italic"
+            android:text="Every story deserves to be remembered."
+            android:textColor="@color/muted_gold"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+</ScrollView>
